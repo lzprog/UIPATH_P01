@@ -1,0 +1,6 @@
+{
+  "Name": "P01",
+  "ProjectType": "Process",
+  "Description": "Exercício 1 da trilha de conhecimento UIPATH - Redesign. ",
+  "MainFile": "Main.xaml"
+}

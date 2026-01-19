@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Q76sIR3uwkKKiR0GyHLjAw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/login" CVScreenId="45bb77f7-ed24-4ef9-b409-2f1a9f9624d8" CvElementArea="340, 670, 79, 45" CvTextArea="358, 682, 45, 21" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="340, 670, 79, 45" DesignTimeScaleFactor="1" ElementType="Button" Guid="37057439-2f5b-4454-836d-426b50c74c44" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="45bb77f7-ed24-4ef9-b409-2f1a9f9624d8" CvTextArea="363, 625, 121, 16" CvTextArgument="Remember Me" CvType="Text" DesignTimeRectangle="363, 625, 121, 16" ElementType="Text" Guid="675cbec1-ea2f-439d-bf53-61665f19892a" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cd16537ebdd841147b887355a025355b.png" xmlns="">0fexSg7dqlUWfdZOapRKWNg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

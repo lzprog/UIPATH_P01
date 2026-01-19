@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="f1RQ2B0zdU-onbzAsfxymw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com" CVScreenId="c9d35839-9c2f-4510-8c53-4b4524166a81" CvElementArea="134, 810, 356, 83" CvTextArea="254, 836, 161, 28" CvTextArgument="Work Items" CvType="Button" DesignTimeRectangle="134, 810, 356, 83" DesignTimeScaleFactor="1" ElementType="Button" Guid="8a347b93-6d1f-4c8c-a63b-a0e14c5edc60" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c9d35839-9c2f-4510-8c53-4b4524166a81" CvTextArea="135, 123, 231, 33" CvTextArgument="ACME System 1" CvType="Text" DesignTimeRectangle="135, 123, 231, 33" ElementType="Text" Guid="826cfda8-82c3-4dc1-944e-ee4b5f21682a" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0a5e892f30a66155de14a985562597e4.png" xmlns="">0SQEfU_6egUe1SZQtdchCNw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

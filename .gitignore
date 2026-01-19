@@ -1,0 +1,8 @@
+.nuget/
+.local/
+.project/
+*.user
+*.tmp
+*.log
+Logs/
+logs/

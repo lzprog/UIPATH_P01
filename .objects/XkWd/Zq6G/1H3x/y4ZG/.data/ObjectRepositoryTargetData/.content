@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bWYnBXB-GU2gJMgyplmQQg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/login" CVScreenId="7cc589e5-cb1e-4364-a3f5-4947d037528e" CvElementArea="467, 464, 487, 36" CvType="InputBox" DesignTimeRectangle="342, 557, 608, 44" DesignTimeScaleFactor="1" ElementType="InputBox" Guid="dd499f93-9885-4951-bf0c-5bb941e91ed9" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7cc589e5-cb1e-4364-a3f5-4947d037528e" CvTextArea="467, 444, 72, 13" CvTextArgument="Password:" CvType="Text" DesignTimeRectangle="342, 530, 90, 16" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl type='' class='controls form-check' tag='DIV' aaname='                                                                                                           ' /&gt;" Guid="43f412c2-5eaf-41d7-b95f-08827acf5e73" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="99f29e115b94050ef8483504fe5b4d4e.png" xmlns="">0FP4s0GoXCkqea5DXoQqDiA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
